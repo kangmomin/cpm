@@ -1,0 +1,22 @@
+{
+  "name": "cpm",
+  "version": "0.1.0",
+  "description": "Prototype CLI for managing Codex-compatible plugins.",
+  "type": "module",
+  "bin": {
+    "cpm": "./bin/cpm.js"
+  },
+  "scripts": {
+    "start": "node ./bin/cpm.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md"
+  ],
+  "license": "UNLICENSED"
+}
