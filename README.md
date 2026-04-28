@@ -2,6 +2,13 @@
 
 `cpm` is a prototype CLI for managing Codex-compatible plugins with a Claude Code marketplace-compatible source model.
 
+## Install
+
+```bash
+npm install -g @kangmomin/cpm
+cpm scope get
+```
+
 ## Scope Model
 
 `cpm` supports three npm-like config scopes:
@@ -57,6 +64,12 @@ Or install from this checkout:
 ```bash
 npm install -g .
 cpm scope get
+```
+
+Publish to npm with:
+
+```bash
+npm publish
 ```
 
 Run tests with:

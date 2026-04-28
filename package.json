@@ -1,10 +1,10 @@
 {
-  "name": "cpm",
-  "version": "0.1.0",
+  "name": "@kangmomin/cpm",
+  "version": "0.2.1",
   "description": "Prototype CLI for managing Codex-compatible plugins.",
   "type": "module",
   "bin": {
-    "cpm": "./bin/cpm.js"
+    "cpm": "bin/cpm.js"
   },
   "scripts": {
     "start": "node ./bin/cpm.js",
@@ -18,5 +18,8 @@
     "src",
     "README.md"
   ],
-  "license": "UNLICENSED"
+  "license": "UNLICENSED",
+  "publishConfig": {
+    "access": "public"
+  }
 }
